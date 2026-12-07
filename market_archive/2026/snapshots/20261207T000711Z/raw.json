@@ -1,0 +1,1870 @@
+[
+  {
+    "away_team": "Philadelphia Eagles",
+    "bookmakers": [
+      {
+        "key": "draftkings",
+        "last_update": "2026-12-07T00:06:45Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:44Z",
+            "outcomes": [
+              {
+                "name": "Arizona Cardinals",
+                "price": -209
+              },
+              {
+                "name": "Philadelphia Eagles",
+                "price": 155
+              }
+            ]
+          }
+        ],
+        "title": "DraftKings"
+      },
+      {
+        "key": "fanduel",
+        "last_update": "2026-12-07T00:06:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:58Z",
+            "outcomes": [
+              {
+                "name": "Arizona Cardinals",
+                "price": -164
+              },
+              {
+                "name": "Philadelphia Eagles",
+                "price": 128
+              }
+            ]
+          }
+        ],
+        "title": "FanDuel"
+      },
+      {
+        "key": "betrivers",
+        "last_update": "2026-12-07T00:07:10Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:07:10Z",
+            "outcomes": [
+              {
+                "name": "Arizona Cardinals",
+                "price": -305
+              },
+              {
+                "name": "Philadelphia Eagles",
+                "price": 225
+              }
+            ]
+          }
+        ],
+        "title": "BetRivers"
+      },
+      {
+        "key": "mybookieag",
+        "last_update": "2026-12-07T00:06:36Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:36Z",
+            "outcomes": [
+              {
+                "name": "Arizona Cardinals",
+                "price": -182
+              },
+              {
+                "name": "Philadelphia Eagles",
+                "price": 130
+              }
+            ]
+          }
+        ],
+        "title": "MyBookie.ag"
+      },
+      {
+        "key": "betmgm",
+        "last_update": "2026-12-07T00:06:07Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:07Z",
+            "outcomes": [
+              {
+                "name": "Arizona Cardinals",
+                "price": -155
+              },
+              {
+                "name": "Philadelphia Eagles",
+                "price": 125
+              }
+            ]
+          }
+        ],
+        "title": "BetMGM"
+      },
+      {
+        "key": "bovada",
+        "last_update": "2026-12-07T00:03:48Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:03:48Z",
+            "outcomes": [
+              {
+                "name": "Arizona Cardinals",
+                "price": -200
+              },
+              {
+                "name": "Philadelphia Eagles",
+                "price": 150
+              }
+            ]
+          }
+        ],
+        "title": "Bovada"
+      }
+    ],
+    "commence_time": "2026-12-06T21:05:28Z",
+    "home_team": "Arizona Cardinals",
+    "id": "f4897f48a5351881280f7598bd826408",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  },
+  {
+    "away_team": "Miami Dolphins",
+    "bookmakers": [],
+    "commence_time": "2026-12-06T21:05:34Z",
+    "home_team": "Denver Broncos",
+    "id": "9a55467e1cd6310ae2af20d8154612e1",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  },
+  {
+    "away_team": "Buffalo Bills",
+    "bookmakers": [
+      {
+        "key": "draftkings",
+        "last_update": "2026-12-07T00:06:45Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:44Z",
+            "outcomes": [
+              {
+                "name": "Buffalo Bills",
+                "price": -197
+              },
+              {
+                "name": "New England Patriots",
+                "price": 147
+              }
+            ]
+          }
+        ],
+        "title": "DraftKings"
+      },
+      {
+        "key": "fanduel",
+        "last_update": "2026-12-07T00:06:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:58Z",
+            "outcomes": [
+              {
+                "name": "Buffalo Bills",
+                "price": -194
+              },
+              {
+                "name": "New England Patriots",
+                "price": 150
+              }
+            ]
+          }
+        ],
+        "title": "FanDuel"
+      },
+      {
+        "key": "betrivers",
+        "last_update": "2026-12-07T00:07:10Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:07:10Z",
+            "outcomes": [
+              {
+                "name": "Buffalo Bills",
+                "price": -210
+              },
+              {
+                "name": "New England Patriots",
+                "price": 163
+              }
+            ]
+          }
+        ],
+        "title": "BetRivers"
+      },
+      {
+        "key": "mybookieag",
+        "last_update": "2026-12-07T00:06:36Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:36Z",
+            "outcomes": [
+              {
+                "name": "Buffalo Bills",
+                "price": -222
+              },
+              {
+                "name": "New England Patriots",
+                "price": 150
+              }
+            ]
+          }
+        ],
+        "title": "MyBookie.ag"
+      },
+      {
+        "key": "betmgm",
+        "last_update": "2026-12-07T00:06:07Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:07Z",
+            "outcomes": [
+              {
+                "name": "Buffalo Bills",
+                "price": -200
+              },
+              {
+                "name": "New England Patriots",
+                "price": 155
+              }
+            ]
+          }
+        ],
+        "title": "BetMGM"
+      },
+      {
+        "key": "pinnacle",
+        "last_update": "2026-12-07T00:06:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:58Z",
+            "outcomes": [
+              {
+                "name": "Buffalo Bills",
+                "price": -257
+              },
+              {
+                "name": "New England Patriots",
+                "price": 214
+              }
+            ]
+          }
+        ],
+        "title": "Pinnacle"
+      },
+      {
+        "key": "bovada",
+        "last_update": "2026-12-07T00:05:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:05:58Z",
+            "outcomes": [
+              {
+                "name": "Buffalo Bills",
+                "price": -190
+              },
+              {
+                "name": "New England Patriots",
+                "price": 145
+              }
+            ]
+          }
+        ],
+        "title": "Bovada"
+      }
+    ],
+    "commence_time": "2026-12-06T21:25:30Z",
+    "home_team": "New England Patriots",
+    "id": "4116dbff75ab7957b69c2152f204b74d",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  },
+  {
+    "away_team": "Carolina Panthers",
+    "bookmakers": [
+      {
+        "key": "fanduel",
+        "last_update": "2026-12-07T00:06:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:58Z",
+            "outcomes": [
+              {
+                "name": "Carolina Panthers",
+                "price": 3500
+              },
+              {
+                "name": "Minnesota Vikings",
+                "price": -50000
+              }
+            ]
+          }
+        ],
+        "title": "FanDuel"
+      }
+    ],
+    "commence_time": "2026-12-06T21:25:55Z",
+    "home_team": "Minnesota Vikings",
+    "id": "c186c605febd6370b292469c9151cfb3",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  },
+  {
+    "away_team": "Houston Texans",
+    "bookmakers": [
+      {
+        "key": "draftkings",
+        "last_update": "2026-12-07T00:06:45Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:44Z",
+            "outcomes": [
+              {
+                "name": "Houston Texans",
+                "price": -130
+              },
+              {
+                "name": "Pittsburgh Steelers",
+                "price": 110
+              }
+            ]
+          }
+        ],
+        "title": "DraftKings"
+      },
+      {
+        "key": "fanduel",
+        "last_update": "2026-12-07T00:06:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:58Z",
+            "outcomes": [
+              {
+                "name": "Houston Texans",
+                "price": -126
+              },
+              {
+                "name": "Pittsburgh Steelers",
+                "price": 108
+              }
+            ]
+          }
+        ],
+        "title": "FanDuel"
+      },
+      {
+        "key": "betus",
+        "last_update": "2026-12-07T00:06:26Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:26Z",
+            "outcomes": [
+              {
+                "name": "Houston Texans",
+                "price": -135
+              },
+              {
+                "name": "Pittsburgh Steelers",
+                "price": 115
+              }
+            ]
+          }
+        ],
+        "title": "BetUS"
+      },
+      {
+        "key": "lowvig",
+        "last_update": "2026-12-07T00:06:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:58Z",
+            "outcomes": [
+              {
+                "name": "Houston Texans",
+                "price": -133
+              },
+              {
+                "name": "Pittsburgh Steelers",
+                "price": 113
+              }
+            ]
+          }
+        ],
+        "title": "LowVig.ag"
+      },
+      {
+        "key": "betonlineag",
+        "last_update": "2026-12-07T00:06:37Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:37Z",
+            "outcomes": [
+              {
+                "name": "Houston Texans",
+                "price": -133
+              },
+              {
+                "name": "Pittsburgh Steelers",
+                "price": 113
+              }
+            ]
+          }
+        ],
+        "title": "BetOnline.ag"
+      },
+      {
+        "key": "betrivers",
+        "last_update": "2026-12-07T00:07:10Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:07:10Z",
+            "outcomes": [
+              {
+                "name": "Houston Texans",
+                "price": -130
+              },
+              {
+                "name": "Pittsburgh Steelers",
+                "price": 108
+              }
+            ]
+          }
+        ],
+        "title": "BetRivers"
+      },
+      {
+        "key": "mybookieag",
+        "last_update": "2026-12-07T00:06:36Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:36Z",
+            "outcomes": [
+              {
+                "name": "Houston Texans",
+                "price": -129
+              },
+              {
+                "name": "Pittsburgh Steelers",
+                "price": 110
+              }
+            ]
+          }
+        ],
+        "title": "MyBookie.ag"
+      },
+      {
+        "key": "betmgm",
+        "last_update": "2026-12-07T00:06:07Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:07Z",
+            "outcomes": [
+              {
+                "name": "Houston Texans",
+                "price": -130
+              },
+              {
+                "name": "Pittsburgh Steelers",
+                "price": 110
+              }
+            ]
+          }
+        ],
+        "title": "BetMGM"
+      },
+      {
+        "key": "pinnacle",
+        "last_update": "2026-12-07T00:06:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:58Z",
+            "outcomes": [
+              {
+                "name": "Houston Texans",
+                "price": -123
+              },
+              {
+                "name": "Pittsburgh Steelers",
+                "price": 112
+              }
+            ]
+          }
+        ],
+        "title": "Pinnacle"
+      },
+      {
+        "key": "bovada",
+        "last_update": "2026-12-07T00:03:48Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:03:48Z",
+            "outcomes": [
+              {
+                "name": "Houston Texans",
+                "price": -132
+              },
+              {
+                "name": "Pittsburgh Steelers",
+                "price": 112
+              }
+            ]
+          }
+        ],
+        "title": "Bovada"
+      }
+    ],
+    "commence_time": "2026-12-07T01:20:00Z",
+    "home_team": "Pittsburgh Steelers",
+    "id": "26bf8e165d2d273ed0772a355f07ab16",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  },
+  {
+    "away_team": "Dallas Cowboys",
+    "bookmakers": [
+      {
+        "key": "draftkings",
+        "last_update": "2026-12-07T00:06:45Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:44Z",
+            "outcomes": [
+              {
+                "name": "Dallas Cowboys",
+                "price": 265
+              },
+              {
+                "name": "Seattle Seahawks",
+                "price": -329
+              }
+            ]
+          }
+        ],
+        "title": "DraftKings"
+      },
+      {
+        "key": "fanduel",
+        "last_update": "2026-12-07T00:06:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:58Z",
+            "outcomes": [
+              {
+                "name": "Dallas Cowboys",
+                "price": 260
+              },
+              {
+                "name": "Seattle Seahawks",
+                "price": -320
+              }
+            ]
+          }
+        ],
+        "title": "FanDuel"
+      },
+      {
+        "key": "betus",
+        "last_update": "2026-12-07T00:06:26Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:26Z",
+            "outcomes": [
+              {
+                "name": "Dallas Cowboys",
+                "price": 265
+              },
+              {
+                "name": "Seattle Seahawks",
+                "price": -325
+              }
+            ]
+          }
+        ],
+        "title": "BetUS"
+      },
+      {
+        "key": "lowvig",
+        "last_update": "2026-12-07T00:06:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:58Z",
+            "outcomes": [
+              {
+                "name": "Dallas Cowboys",
+                "price": 263
+              },
+              {
+                "name": "Seattle Seahawks",
+                "price": -325
+              }
+            ]
+          }
+        ],
+        "title": "LowVig.ag"
+      },
+      {
+        "key": "betonlineag",
+        "last_update": "2026-12-07T00:06:37Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:37Z",
+            "outcomes": [
+              {
+                "name": "Dallas Cowboys",
+                "price": 263
+              },
+              {
+                "name": "Seattle Seahawks",
+                "price": -325
+              }
+            ]
+          }
+        ],
+        "title": "BetOnline.ag"
+      },
+      {
+        "key": "betrivers",
+        "last_update": "2026-12-07T00:07:10Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:07:10Z",
+            "outcomes": [
+              {
+                "name": "Dallas Cowboys",
+                "price": 265
+              },
+              {
+                "name": "Seattle Seahawks",
+                "price": -345
+              }
+            ]
+          }
+        ],
+        "title": "BetRivers"
+      },
+      {
+        "key": "mybookieag",
+        "last_update": "2026-12-07T00:06:36Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:36Z",
+            "outcomes": [
+              {
+                "name": "Dallas Cowboys",
+                "price": 255
+              },
+              {
+                "name": "Seattle Seahawks",
+                "price": -336
+              }
+            ]
+          }
+        ],
+        "title": "MyBookie.ag"
+      },
+      {
+        "key": "betmgm",
+        "last_update": "2026-12-07T00:06:07Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:07Z",
+            "outcomes": [
+              {
+                "name": "Dallas Cowboys",
+                "price": 260
+              },
+              {
+                "name": "Seattle Seahawks",
+                "price": -325
+              }
+            ]
+          }
+        ],
+        "title": "BetMGM"
+      },
+      {
+        "key": "pinnacle",
+        "last_update": "2026-12-07T00:06:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:58Z",
+            "outcomes": [
+              {
+                "name": "Dallas Cowboys",
+                "price": 256
+              },
+              {
+                "name": "Seattle Seahawks",
+                "price": -307
+              }
+            ]
+          }
+        ],
+        "title": "Pinnacle"
+      },
+      {
+        "key": "bovada",
+        "last_update": "2026-12-07T00:03:48Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:03:48Z",
+            "outcomes": [
+              {
+                "name": "Dallas Cowboys",
+                "price": 255
+              },
+              {
+                "name": "Seattle Seahawks",
+                "price": -310
+              }
+            ]
+          }
+        ],
+        "title": "Bovada"
+      }
+    ],
+    "commence_time": "2026-12-08T01:15:00Z",
+    "home_team": "Seattle Seahawks",
+    "id": "0db4646c964ecdff19957373fe707546",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  },
+  {
+    "away_team": "Minnesota Vikings",
+    "bookmakers": [
+      {
+        "key": "draftkings",
+        "last_update": "2026-12-07T00:06:45Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:44Z",
+            "outcomes": [
+              {
+                "name": "Minnesota Vikings",
+                "price": -263
+              },
+              {
+                "name": "New England Patriots",
+                "price": 217
+              }
+            ]
+          }
+        ],
+        "title": "DraftKings"
+      },
+      {
+        "key": "fanduel",
+        "last_update": "2026-12-07T00:06:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:58Z",
+            "outcomes": [
+              {
+                "name": "Minnesota Vikings",
+                "price": -245
+              },
+              {
+                "name": "New England Patriots",
+                "price": 200
+              }
+            ]
+          }
+        ],
+        "title": "FanDuel"
+      },
+      {
+        "key": "betrivers",
+        "last_update": "2026-12-07T00:07:10Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:07:10Z",
+            "outcomes": [
+              {
+                "name": "Minnesota Vikings",
+                "price": -275
+              },
+              {
+                "name": "New England Patriots",
+                "price": 215
+              }
+            ]
+          }
+        ],
+        "title": "BetRivers"
+      }
+    ],
+    "commence_time": "2026-12-11T01:15:00Z",
+    "home_team": "New England Patriots",
+    "id": "01548e41e7ba5318bb25c9bc2a32f73d",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  },
+  {
+    "away_team": "Atlanta Falcons",
+    "bookmakers": [
+      {
+        "key": "draftkings",
+        "last_update": "2026-12-07T00:06:45Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:45Z",
+            "outcomes": [
+              {
+                "name": "Atlanta Falcons",
+                "price": 156
+              },
+              {
+                "name": "Cleveland Browns",
+                "price": -186
+              }
+            ]
+          }
+        ],
+        "title": "DraftKings"
+      },
+      {
+        "key": "fanduel",
+        "last_update": "2026-12-07T00:06:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:58Z",
+            "outcomes": [
+              {
+                "name": "Atlanta Falcons",
+                "price": 164
+              },
+              {
+                "name": "Cleveland Browns",
+                "price": -196
+              }
+            ]
+          }
+        ],
+        "title": "FanDuel"
+      },
+      {
+        "key": "betrivers",
+        "last_update": "2026-12-07T00:07:10Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:07:10Z",
+            "outcomes": [
+              {
+                "name": "Atlanta Falcons",
+                "price": 148
+              },
+              {
+                "name": "Cleveland Browns",
+                "price": -195
+              }
+            ]
+          }
+        ],
+        "title": "BetRivers"
+      }
+    ],
+    "commence_time": "2026-12-13T18:00:00Z",
+    "home_team": "Cleveland Browns",
+    "id": "f7fba6b1804e02292ee0ce4738484258",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  },
+  {
+    "away_team": "Tampa Bay Buccaneers",
+    "bookmakers": [
+      {
+        "key": "draftkings",
+        "last_update": "2026-12-07T00:06:45Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:45Z",
+            "outcomes": [
+              {
+                "name": "Baltimore Ravens",
+                "price": -123
+              },
+              {
+                "name": "Tampa Bay Buccaneers",
+                "price": 104
+              }
+            ]
+          }
+        ],
+        "title": "DraftKings"
+      },
+      {
+        "key": "fanduel",
+        "last_update": "2026-12-07T00:06:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:58Z",
+            "outcomes": [
+              {
+                "name": "Baltimore Ravens",
+                "price": -132
+              },
+              {
+                "name": "Tampa Bay Buccaneers",
+                "price": 112
+              }
+            ]
+          }
+        ],
+        "title": "FanDuel"
+      },
+      {
+        "key": "betrivers",
+        "last_update": "2026-12-07T00:07:10Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:07:10Z",
+            "outcomes": [
+              {
+                "name": "Baltimore Ravens",
+                "price": -134
+              },
+              {
+                "name": "Tampa Bay Buccaneers",
+                "price": 110
+              }
+            ]
+          }
+        ],
+        "title": "BetRivers"
+      }
+    ],
+    "commence_time": "2026-12-13T18:00:00Z",
+    "home_team": "Baltimore Ravens",
+    "id": "bec99e2f2b4c80e345731d69ee38d831",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  },
+  {
+    "away_team": "New Orleans Saints",
+    "bookmakers": [
+      {
+        "key": "draftkings",
+        "last_update": "2026-12-07T00:06:45Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:45Z",
+            "outcomes": [
+              {
+                "name": "Carolina Panthers",
+                "price": -311
+              },
+              {
+                "name": "New Orleans Saints",
+                "price": 253
+              }
+            ]
+          }
+        ],
+        "title": "DraftKings"
+      },
+      {
+        "key": "fanduel",
+        "last_update": "2026-12-07T00:06:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:58Z",
+            "outcomes": [
+              {
+                "name": "Carolina Panthers",
+                "price": -300
+              },
+              {
+                "name": "New Orleans Saints",
+                "price": 245
+              }
+            ]
+          }
+        ],
+        "title": "FanDuel"
+      },
+      {
+        "key": "betrivers",
+        "last_update": "2026-12-07T00:07:10Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:07:10Z",
+            "outcomes": [
+              {
+                "name": "Carolina Panthers",
+                "price": -315
+              },
+              {
+                "name": "New Orleans Saints",
+                "price": 225
+              }
+            ]
+          }
+        ],
+        "title": "BetRivers"
+      }
+    ],
+    "commence_time": "2026-12-13T18:00:00Z",
+    "home_team": "Carolina Panthers",
+    "id": "dcc7b377d3b3ec990304612bbef47d3d",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  },
+  {
+    "away_team": "Chicago Bears",
+    "bookmakers": [
+      {
+        "key": "draftkings",
+        "last_update": "2026-12-07T00:06:45Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:44Z",
+            "outcomes": [
+              {
+                "name": "Chicago Bears",
+                "price": -1560
+              },
+              {
+                "name": "Miami Dolphins",
+                "price": 890
+              }
+            ]
+          }
+        ],
+        "title": "DraftKings"
+      },
+      {
+        "key": "fanduel",
+        "last_update": "2026-12-07T00:06:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:58Z",
+            "outcomes": [
+              {
+                "name": "Chicago Bears",
+                "price": -1500
+              },
+              {
+                "name": "Miami Dolphins",
+                "price": 870
+              }
+            ]
+          }
+        ],
+        "title": "FanDuel"
+      },
+      {
+        "key": "betrivers",
+        "last_update": "2026-12-07T00:07:10Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:07:10Z",
+            "outcomes": [
+              {
+                "name": "Chicago Bears",
+                "price": -2000
+              },
+              {
+                "name": "Miami Dolphins",
+                "price": 950
+              }
+            ]
+          }
+        ],
+        "title": "BetRivers"
+      }
+    ],
+    "commence_time": "2026-12-13T18:00:00Z",
+    "home_team": "Miami Dolphins",
+    "id": "2c6added7199a59f1e9dae8492c29da4",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  },
+  {
+    "away_team": "Kansas City Chiefs",
+    "bookmakers": [
+      {
+        "key": "draftkings",
+        "last_update": "2026-12-07T00:06:45Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:44Z",
+            "outcomes": [
+              {
+                "name": "Cincinnati Bengals",
+                "price": 103
+              },
+              {
+                "name": "Kansas City Chiefs",
+                "price": -122
+              }
+            ]
+          }
+        ],
+        "title": "DraftKings"
+      },
+      {
+        "key": "fanduel",
+        "last_update": "2026-12-07T00:06:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:58Z",
+            "outcomes": [
+              {
+                "name": "Cincinnati Bengals",
+                "price": 102
+              },
+              {
+                "name": "Kansas City Chiefs",
+                "price": -120
+              }
+            ]
+          }
+        ],
+        "title": "FanDuel"
+      },
+      {
+        "key": "betrivers",
+        "last_update": "2026-12-07T00:07:10Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:07:10Z",
+            "outcomes": [
+              {
+                "name": "Cincinnati Bengals",
+                "price": 104
+              },
+              {
+                "name": "Kansas City Chiefs",
+                "price": -127
+              }
+            ]
+          }
+        ],
+        "title": "BetRivers"
+      }
+    ],
+    "commence_time": "2026-12-13T18:00:00Z",
+    "home_team": "Cincinnati Bengals",
+    "id": "180b5fa7ea6bd0d2d9ddb9ba5ee38cc0",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  },
+  {
+    "away_team": "Denver Broncos",
+    "bookmakers": [
+      {
+        "key": "draftkings",
+        "last_update": "2026-12-07T00:06:45Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:44Z",
+            "outcomes": [
+              {
+                "name": "Denver Broncos",
+                "price": -199
+              },
+              {
+                "name": "New York Jets",
+                "price": 167
+              }
+            ]
+          }
+        ],
+        "title": "DraftKings"
+      },
+      {
+        "key": "fanduel",
+        "last_update": "2026-12-07T00:06:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:58Z",
+            "outcomes": [
+              {
+                "name": "Denver Broncos",
+                "price": -178
+              },
+              {
+                "name": "New York Jets",
+                "price": 150
+              }
+            ]
+          }
+        ],
+        "title": "FanDuel"
+      },
+      {
+        "key": "betrivers",
+        "last_update": "2026-12-07T00:07:10Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:07:10Z",
+            "outcomes": [
+              {
+                "name": "Denver Broncos",
+                "price": -195
+              },
+              {
+                "name": "New York Jets",
+                "price": 150
+              }
+            ]
+          }
+        ],
+        "title": "BetRivers"
+      }
+    ],
+    "commence_time": "2026-12-13T18:00:00Z",
+    "home_team": "New York Jets",
+    "id": "5185ace33aebc87d39074147940f2fa5",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  },
+  {
+    "away_team": "Tennessee Titans",
+    "bookmakers": [
+      {
+        "key": "draftkings",
+        "last_update": "2026-12-07T00:06:45Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:44Z",
+            "outcomes": [
+              {
+                "name": "Detroit Lions",
+                "price": -534
+              },
+              {
+                "name": "Tennessee Titans",
+                "price": 405
+              }
+            ]
+          }
+        ],
+        "title": "DraftKings"
+      },
+      {
+        "key": "fanduel",
+        "last_update": "2026-12-07T00:06:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:58Z",
+            "outcomes": [
+              {
+                "name": "Detroit Lions",
+                "price": -700
+              },
+              {
+                "name": "Tennessee Titans",
+                "price": 500
+              }
+            ]
+          }
+        ],
+        "title": "FanDuel"
+      },
+      {
+        "key": "betrivers",
+        "last_update": "2026-12-07T00:07:10Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:07:10Z",
+            "outcomes": [
+              {
+                "name": "Detroit Lions",
+                "price": -590
+              },
+              {
+                "name": "Tennessee Titans",
+                "price": 425
+              }
+            ]
+          }
+        ],
+        "title": "BetRivers"
+      }
+    ],
+    "commence_time": "2026-12-13T18:00:00Z",
+    "home_team": "Detroit Lions",
+    "id": "a31f461ccd92e1072f23ccfae281ae9a",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  },
+  {
+    "away_team": "Houston Texans",
+    "bookmakers": [
+      {
+        "key": "draftkings",
+        "last_update": "2026-12-07T00:06:45Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:45Z",
+            "outcomes": [
+              {
+                "name": "Houston Texans",
+                "price": -183
+              },
+              {
+                "name": "Washington Commanders",
+                "price": 154
+              }
+            ]
+          }
+        ],
+        "title": "DraftKings"
+      },
+      {
+        "key": "fanduel",
+        "last_update": "2026-12-07T00:06:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:58Z",
+            "outcomes": [
+              {
+                "name": "Houston Texans",
+                "price": -168
+              },
+              {
+                "name": "Washington Commanders",
+                "price": 142
+              }
+            ]
+          }
+        ],
+        "title": "FanDuel"
+      },
+      {
+        "key": "betrivers",
+        "last_update": "2026-12-07T00:07:10Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:07:10Z",
+            "outcomes": [
+              {
+                "name": "Houston Texans",
+                "price": -195
+              },
+              {
+                "name": "Washington Commanders",
+                "price": 155
+              }
+            ]
+          }
+        ],
+        "title": "BetRivers"
+      }
+    ],
+    "commence_time": "2026-12-13T18:00:00Z",
+    "home_team": "Washington Commanders",
+    "id": "5dc9cb8fba610d682dc670ae4e7d59f3",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  },
+  {
+    "away_team": "Indianapolis Colts",
+    "bookmakers": [
+      {
+        "key": "draftkings",
+        "last_update": "2026-12-07T00:06:45Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:45Z",
+            "outcomes": [
+              {
+                "name": "Indianapolis Colts",
+                "price": 190
+              },
+              {
+                "name": "Philadelphia Eagles",
+                "price": -228
+              }
+            ]
+          }
+        ],
+        "title": "DraftKings"
+      },
+      {
+        "key": "fanduel",
+        "last_update": "2026-12-07T00:06:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:58Z",
+            "outcomes": [
+              {
+                "name": "Indianapolis Colts",
+                "price": 176
+              },
+              {
+                "name": "Philadelphia Eagles",
+                "price": -210
+              }
+            ]
+          }
+        ],
+        "title": "FanDuel"
+      },
+      {
+        "key": "betrivers",
+        "last_update": "2026-12-07T00:07:10Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:07:10Z",
+            "outcomes": [
+              {
+                "name": "Indianapolis Colts",
+                "price": 180
+              },
+              {
+                "name": "Philadelphia Eagles",
+                "price": -225
+              }
+            ]
+          }
+        ],
+        "title": "BetRivers"
+      }
+    ],
+    "commence_time": "2026-12-13T18:00:00Z",
+    "home_team": "Philadelphia Eagles",
+    "id": "45203f985f8d1567ad19b0617dd267f8",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  },
+  {
+    "away_team": "Los Angeles Chargers",
+    "bookmakers": [
+      {
+        "key": "draftkings",
+        "last_update": "2026-12-07T00:06:45Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:45Z",
+            "outcomes": [
+              {
+                "name": "Las Vegas Raiders",
+                "price": -195
+              },
+              {
+                "name": "Los Angeles Chargers",
+                "price": 164
+              }
+            ]
+          }
+        ],
+        "title": "DraftKings"
+      },
+      {
+        "key": "fanduel",
+        "last_update": "2026-12-07T00:06:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:58Z",
+            "outcomes": [
+              {
+                "name": "Las Vegas Raiders",
+                "price": -190
+              },
+              {
+                "name": "Los Angeles Chargers",
+                "price": 160
+              }
+            ]
+          }
+        ],
+        "title": "FanDuel"
+      },
+      {
+        "key": "betrivers",
+        "last_update": "2026-12-07T00:07:10Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:07:10Z",
+            "outcomes": [
+              {
+                "name": "Las Vegas Raiders",
+                "price": -195
+              },
+              {
+                "name": "Los Angeles Chargers",
+                "price": 155
+              }
+            ]
+          }
+        ],
+        "title": "BetRivers"
+      }
+    ],
+    "commence_time": "2026-12-13T21:05:00Z",
+    "home_team": "Las Vegas Raiders",
+    "id": "484c491dc1dee090d740ba077b7d9709",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  },
+  {
+    "away_team": "Los Angeles Rams",
+    "bookmakers": [
+      {
+        "key": "draftkings",
+        "last_update": "2026-12-07T00:06:45Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:45Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Rams",
+                "price": 171
+              },
+              {
+                "name": "San Francisco 49ers",
+                "price": -205
+              }
+            ]
+          }
+        ],
+        "title": "DraftKings"
+      },
+      {
+        "key": "fanduel",
+        "last_update": "2026-12-07T00:06:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:58Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Rams",
+                "price": 188
+              },
+              {
+                "name": "San Francisco 49ers",
+                "price": -225
+              }
+            ]
+          }
+        ],
+        "title": "FanDuel"
+      },
+      {
+        "key": "betrivers",
+        "last_update": "2026-12-07T00:07:10Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:07:10Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Rams",
+                "price": 175
+              },
+              {
+                "name": "San Francisco 49ers",
+                "price": -215
+              }
+            ]
+          }
+        ],
+        "title": "BetRivers"
+      }
+    ],
+    "commence_time": "2026-12-13T21:25:00Z",
+    "home_team": "San Francisco 49ers",
+    "id": "6174916c7e2df8d1b80a88cfbd259d44",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  },
+  {
+    "away_team": "New York Giants",
+    "bookmakers": [
+      {
+        "key": "draftkings",
+        "last_update": "2026-12-07T00:06:45Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:45Z",
+            "outcomes": [
+              {
+                "name": "New York Giants",
+                "price": 259
+              },
+              {
+                "name": "Seattle Seahawks",
+                "price": -320
+              }
+            ]
+          }
+        ],
+        "title": "DraftKings"
+      },
+      {
+        "key": "fanduel",
+        "last_update": "2026-12-07T00:06:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:58Z",
+            "outcomes": [
+              {
+                "name": "New York Giants",
+                "price": 280
+              },
+              {
+                "name": "Seattle Seahawks",
+                "price": -350
+              }
+            ]
+          }
+        ],
+        "title": "FanDuel"
+      },
+      {
+        "key": "betrivers",
+        "last_update": "2026-12-07T00:07:10Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:07:10Z",
+            "outcomes": [
+              {
+                "name": "New York Giants",
+                "price": 275
+              },
+              {
+                "name": "Seattle Seahawks",
+                "price": -345
+              }
+            ]
+          }
+        ],
+        "title": "BetRivers"
+      }
+    ],
+    "commence_time": "2026-12-13T21:25:00Z",
+    "home_team": "Seattle Seahawks",
+    "id": "f5ab9d8455daf9e2a6c4c443fe0cd19f",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  },
+  {
+    "away_team": "Buffalo Bills",
+    "bookmakers": [
+      {
+        "key": "draftkings",
+        "last_update": "2026-12-07T00:06:45Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:45Z",
+            "outcomes": [
+              {
+                "name": "Buffalo Bills",
+                "price": -151
+              },
+              {
+                "name": "Green Bay Packers",
+                "price": 128
+              }
+            ]
+          }
+        ],
+        "title": "DraftKings"
+      },
+      {
+        "key": "fanduel",
+        "last_update": "2026-12-07T00:06:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:58Z",
+            "outcomes": [
+              {
+                "name": "Buffalo Bills",
+                "price": -136
+              },
+              {
+                "name": "Green Bay Packers",
+                "price": 116
+              }
+            ]
+          }
+        ],
+        "title": "FanDuel"
+      },
+      {
+        "key": "betrivers",
+        "last_update": "2026-12-07T00:07:10Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:07:10Z",
+            "outcomes": [
+              {
+                "name": "Buffalo Bills",
+                "price": -155
+              },
+              {
+                "name": "Green Bay Packers",
+                "price": 128
+              }
+            ]
+          }
+        ],
+        "title": "BetRivers"
+      }
+    ],
+    "commence_time": "2026-12-14T01:20:00Z",
+    "home_team": "Green Bay Packers",
+    "id": "c4877c048defcb80e0ab37c0688f37f6",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  },
+  {
+    "away_team": "Pittsburgh Steelers",
+    "bookmakers": [
+      {
+        "key": "draftkings",
+        "last_update": "2026-12-07T00:06:45Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:45Z",
+            "outcomes": [
+              {
+                "name": "Jacksonville Jaguars",
+                "price": -302
+              },
+              {
+                "name": "Pittsburgh Steelers",
+                "price": 246
+              }
+            ]
+          }
+        ],
+        "title": "DraftKings"
+      },
+      {
+        "key": "fanduel",
+        "last_update": "2026-12-07T00:06:58Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:06:58Z",
+            "outcomes": [
+              {
+                "name": "Jacksonville Jaguars",
+                "price": -320
+              },
+              {
+                "name": "Pittsburgh Steelers",
+                "price": 260
+              }
+            ]
+          }
+        ],
+        "title": "FanDuel"
+      },
+      {
+        "key": "betrivers",
+        "last_update": "2026-12-07T00:07:10Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-07T00:07:10Z",
+            "outcomes": [
+              {
+                "name": "Jacksonville Jaguars",
+                "price": -305
+              },
+              {
+                "name": "Pittsburgh Steelers",
+                "price": 240
+              }
+            ]
+          }
+        ],
+        "title": "BetRivers"
+      }
+    ],
+    "commence_time": "2026-12-15T01:15:00Z",
+    "home_team": "Jacksonville Jaguars",
+    "id": "690e2ee2ed5f0875f7cbaecdc51373f5",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  }
+]
