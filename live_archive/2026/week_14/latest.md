@@ -1,6 +1,6 @@
 # NFL Pick'em — 2026 Week 14
 
-Snapshot UTC: `2026-12-14T00:54:51Z`
+Snapshot UTC: `2026-12-15T01:03:01Z`
 Model: `prospective-v1-frozen-2025`
 Snapshot role: **FINAL_ENTRY** — official entry snapshot
 
@@ -8,4 +8,4 @@ Frozen 2026 rules: market anchor; residual only for <52.5% tossups; true underdo
 
 | Kickoff UTC | Game | Market | Matchup dog | Variance dog | Pick | Decision |
 |---|---|---:|---:|---:|---|---|
-| 2026-12-14 01:20Z | BUF @ GB | BUF 58.0% | 33.4% | 27.2% | **BUF** | FOLLOW_MARKET |
+| 2026-12-15 01:15Z | PIT @ JAX | JAX 69.5% | 34.1% | 30.7% | **JAX** | FOLLOW_MARKET |
