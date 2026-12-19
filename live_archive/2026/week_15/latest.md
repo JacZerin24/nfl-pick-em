@@ -1,6 +1,6 @@
 # NFL Pick'em — 2026 Week 15
 
-Snapshot UTC: `2026-12-17T15:49:16Z`
+Snapshot UTC: `2026-12-19T21:48:01Z`
 Model: `prospective-v1-frozen-2025`
 Snapshot role: **FINAL_ENTRY** — official entry snapshot
 
@@ -8,4 +8,4 @@ Frozen 2026 rules: market anchor; residual only for <52.5% tossups; true underdo
 
 | Kickoff UTC | Game | Market | Matchup dog | Variance dog | Pick | Decision |
 |---|---|---:|---:|---:|---|---|
-| 2026-12-18 01:15Z | SF @ LAC | SF 82.7% | 11.9% | 19.1% | **SF** | FOLLOW_MARKET |
+| 2026-12-19 22:00Z | SEA @ PHI | SEA 84.5% | 19.3% | 15.9% | **SEA** | FOLLOW_MARKET |
