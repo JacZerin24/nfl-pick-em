@@ -1,0 +1,566 @@
+{
+ "live_archive/2026/week_01/snapshots/20260906T035259Z/picks.csv": [
+  [
+   "a0f865a438a435d075c941fef37bffcb72b0122b",
+   "2026-09-06T03:53:37Z"
+  ]
+ ],
+ "live_archive/2026/week_01/snapshots/20260906T040029Z/picks.csv": [
+  [
+   "bb96faee513bd8751c16f1e7e71cee621577c781",
+   "2026-09-06T04:01:10Z"
+  ]
+ ],
+ "live_archive/2026/week_01/snapshots/20260908T000054Z/picks.csv": [
+  [
+   "549d24154a66cd199ca4f8b230b82db713966a16",
+   "2026-09-08T00:01:26Z"
+  ]
+ ],
+ "live_archive/2026/week_01/snapshots/20260906T035655Z/picks.csv": [
+  [
+   "b7340e3bdf2b8e34f6a331f2fca4aae7d312530f",
+   "2026-09-06T03:57:24Z"
+  ]
+ ],
+ "live_archive/2026/week_01/snapshots/20260909T071826Z/picks.csv": [
+  [
+   "91e1f544e6e557f86d630fb490c01cf8407d3075",
+   "2026-09-09T07:18:29Z"
+  ]
+ ],
+ "live_archive/2026/week_01/snapshots/20260909T224342Z/picks.csv": [
+  [
+   "2c96dc01369cb9c246cf8c824013c846fe866b89",
+   "2026-09-09T22:43:44Z"
+  ]
+ ],
+ "live_archive/2026/week_01/snapshots/20260910T224506Z/picks.csv": [
+  [
+   "42fd5831ce0c65ee055845eca17a2c9829e5f84b",
+   "2026-09-10T22:45:07Z"
+  ]
+ ],
+ "live_archive/2026/week_01/snapshots/20260911T002301Z/picks.csv": [
+  [
+   "eebe56f5046d813cf8ae575cd8f7fda1aa449e41",
+   "2026-09-11T00:23:05Z"
+  ]
+ ],
+ "live_archive/2026/week_01/snapshots/20260913T144005Z/picks.csv": [
+  [
+   "38b72edd0cda65465d5184fb5d79ac952b9f8e50",
+   "2026-09-13T14:40:07Z"
+  ]
+ ],
+ "live_archive/2026/week_01/snapshots/20260913T181944Z/picks.csv": [
+  [
+   "5c378ae9e7b3e24b93a1f81ce225da1a58dbc1fa",
+   "2026-09-13T18:19:47Z"
+  ]
+ ],
+ "live_archive/2026/week_01/snapshots/20260913T232658Z/picks.csv": [
+  [
+   "6e6cfca79682e1a6d19d6497d89a7f045177811c",
+   "2026-09-13T23:27:01Z"
+  ]
+ ],
+ "live_archive/2026/week_01/snapshots/20260913T201301Z/picks.csv": [
+  [
+   "f4ca3b5dc76e60391625f5918ee0d1926f3dcc4d",
+   "2026-09-13T20:13:06Z"
+  ]
+ ],
+ "live_archive/2026/week_01/snapshots/20260914T000852Z/picks.csv": [
+  [
+   "e69f64622590a8b89242b3a97e8668aefa08f3bb",
+   "2026-09-14T00:08:57Z"
+  ]
+ ],
+ "live_archive/2026/week_01/snapshots/20260914T183256Z/picks.csv": [
+  [
+   "ad35f05d23ef0c8bb4eb52e28de4126b703a1d1d",
+   "2026-09-14T18:32:59Z"
+  ]
+ ],
+ "live_archive/2026/week_01/snapshots/20260914T224405Z/picks.csv": [
+  [
+   "6004ee5382da7077b15e124c71a404bb255d393d",
+   "2026-09-14T22:44:08Z"
+  ]
+ ],
+ "live_archive/2026/week_01/snapshots/20260915T000301Z/picks.csv": [
+  [
+   "85578b0ed211f0231af1797b2a5e529b4dc05677",
+   "2026-09-15T00:03:06Z"
+  ]
+ ],
+ "live_archive/2026/week_02/snapshots/20260917T005139Z/picks.csv": [
+  [
+   "9ea0150390605f0242a8a6c9d78e7db834bd0a3d",
+   "2026-09-17T00:51:42Z"
+  ]
+ ],
+ "live_archive/2026/week_02/snapshots/20260918T000301Z/picks.csv": [
+  [
+   "d5282c46811fccbbb052014f823d622ff4c60917",
+   "2026-09-18T00:03:05Z"
+  ]
+ ],
+ "live_archive/2026/week_02/snapshots/20260920T052752Z/picks.csv": [
+  [
+   "71b209fbdf95b95c6cf9130f579d83ec3c39835c",
+   "2026-09-20T05:27:56Z"
+  ]
+ ],
+ "live_archive/2026/week_02/snapshots/20260920T133547Z/picks.csv": [
+  [
+   "f25e6b2e9f071e43c54ab88517e9cd03be5cdcaa",
+   "2026-09-20T13:35:50Z"
+  ]
+ ],
+ "live_archive/2026/week_02/snapshots/20260921T155425Z/picks.csv": [
+  [
+   "98d5d2d4554f99f21186a8f4f34b8b22d682817d",
+   "2026-09-21T15:54:27Z"
+  ]
+ ],
+ "live_archive/2026/week_03/snapshots/20260921T183736Z/picks.csv": [
+  [
+   "798eac6779066612ece490d2d147573b3be72c31",
+   "2026-09-21T18:37:38Z"
+  ]
+ ],
+ "live_archive/2026/week_03/snapshots/20260924T014102Z/picks.csv": [
+  [
+   "6e41eb8890e6dbc2ce9dcae96bb4593012a811af",
+   "2026-09-24T01:41:05Z"
+  ]
+ ],
+ "live_archive/2026/week_03/snapshots/20260924T141319Z/picks.csv": [
+  [
+   "0be2e5b528815c1f5857ada6c18cbc1b4834dda3",
+   "2026-09-24T14:13:22Z"
+  ]
+ ],
+ "live_archive/2026/week_03/snapshots/20260927T045140Z/picks.csv": [
+  [
+   "555d971c1cbaacdf287a4225ecabed5951e6deb8",
+   "2026-09-27T04:51:42Z"
+  ]
+ ],
+ "live_archive/2026/week_03/snapshots/20260927T144238Z/picks.csv": [
+  [
+   "d557cc86e5c17fbc64e04cb709a8194a02e1b121",
+   "2026-09-27T14:42:41Z"
+  ]
+ ],
+ "live_archive/2026/week_04/snapshots/20260928T200600Z/picks.csv": [
+  [
+   "bf92b52b74720dbe5ea3f96cc58e192611d4f29e",
+   "2026-09-28T20:06:02Z"
+  ]
+ ],
+ "live_archive/2026/week_03/snapshots/20260928T174003Z/picks.csv": [
+  [
+   "94841e361a9890406f1fce5cbf2a790b885adecd",
+   "2026-09-28T17:40:05Z"
+  ]
+ ],
+ "live_archive/2026/week_04/snapshots/20261001T162755Z/picks.csv": [
+  [
+   "d2caa6caa9d9d87e657a97bfac40acfceedf4ff1",
+   "2026-10-01T16:27:58Z"
+  ]
+ ],
+ "live_archive/2026/week_04/snapshots/20261004T144824Z/picks.csv": [
+  [
+   "4894cc32227bd190c0f305daf42257a6f8bd9cc4",
+   "2026-10-04T14:48:27Z"
+  ]
+ ],
+ "live_archive/2026/week_04/snapshots/20261005T182912Z/picks.csv": [
+  [
+   "2d5723d894fc0bb456cc92721f2d032103bea1b6",
+   "2026-10-05T18:29:14Z"
+  ]
+ ],
+ "live_archive/2026/week_05/snapshots/20261005T211001Z/picks.csv": [
+  [
+   "02d7c81ce273d92d1fdef2e1d67534c75ebdb39a",
+   "2026-10-05T21:10:04Z"
+  ]
+ ],
+ "live_archive/2026/week_05/snapshots/20261008T162921Z/picks.csv": [
+  [
+   "675704df1566cfb4542296de8b1197c66649482a",
+   "2026-10-08T16:29:23Z"
+  ]
+ ],
+ "live_archive/2026/week_05/snapshots/20261012T190346Z/picks.csv": [
+  [
+   "423ae3a99bfb58b898a1430d60f673bbb8c8e607",
+   "2026-10-12T19:03:49Z"
+  ]
+ ],
+ "live_archive/2026/week_05/snapshots/20261011T154155Z/picks.csv": [
+  [
+   "4ed37ab3ed580e6d557767534a70ec1b3a4001d2",
+   "2026-10-11T15:41:58Z"
+  ]
+ ],
+ "live_archive/2026/week_05/snapshots/20261011T150548Z/picks.csv": [
+  [
+   "3a8e818aca374147a954717e1e37faed10c4ff75",
+   "2026-10-11T15:05:50Z"
+  ]
+ ],
+ "live_archive/2026/week_06/snapshots/20261012T214239Z/picks.csv": [
+  [
+   "a9802b2cfb5fa235b615fedf9909bce4876857d2",
+   "2026-10-12T21:42:43Z"
+  ]
+ ],
+ "live_archive/2026/week_06/snapshots/20261015T175220Z/picks.csv": [
+  [
+   "e0e589e441f36f793601bdcfc84884138d8aea3d",
+   "2026-10-15T17:52:24Z"
+  ]
+ ],
+ "live_archive/2026/week_06/snapshots/20261015T141021Z/picks.csv": [
+  [
+   "a3ac80f64c0de2ab0250bb820701edac4a941b5d",
+   "2026-10-15T14:10:23Z"
+  ]
+ ],
+ "live_archive/2026/week_06/snapshots/20261014T121855Z/picks.csv": [
+  [
+   "f15a06755551dfaa081c4394500eb5f81df0e8dd",
+   "2026-10-14T12:18:58Z"
+  ]
+ ],
+ "live_archive/2026/week_06/snapshots/20261018T050800Z/picks.csv": [
+  [
+   "d98cbd54c02c27da021e5af838ec4304df303517",
+   "2026-10-18T05:08:03Z"
+  ]
+ ],
+ "live_archive/2026/week_06/snapshots/20261016T231229Z/picks.csv": [
+  [
+   "4a80b81f49a16b9aad10e46076dbb5e1e93b762f",
+   "2026-10-16T23:12:31Z"
+  ]
+ ],
+ "live_archive/2026/week_06/snapshots/20261018T131801Z/picks.csv": [
+  [
+   "4398374678bd3e8d692e34795e4c9f8c83c9e2b0",
+   "2026-10-18T13:18:05Z"
+  ]
+ ],
+ "live_archive/2026/week_06/snapshots/20261018T113910Z/picks.csv": [
+  [
+   "cb51f452f26fcc08316fe3a809e43577c16546e6",
+   "2026-10-18T11:39:13Z"
+  ]
+ ],
+ "live_archive/2026/week_06/snapshots/20261018T160620Z/picks.csv": [
+  [
+   "bc3b16e0c5dacea1fc76339e025047774eccbf7d",
+   "2026-10-18T16:06:23Z"
+  ]
+ ],
+ "live_archive/2026/week_06/snapshots/20261018T195301Z/picks.csv": [
+  [
+   "3cdfdada897b870837f6705257ef628374296e3b",
+   "2026-10-18T19:53:05Z"
+  ]
+ ],
+ "live_archive/2026/week_06/snapshots/20261018T165026Z/picks.csv": [
+  [
+   "00e9f2c6f158d75e24c54d06c896346ab71f4786",
+   "2026-10-18T16:50:31Z"
+  ]
+ ],
+ "live_archive/2026/week_06/snapshots/20261019T000801Z/picks.csv": [
+  [
+   "217ef84f718607f82f70f276fd1cc2cc8c25eef7",
+   "2026-10-19T00:08:05Z"
+  ]
+ ],
+ "live_archive/2026/week_06/snapshots/20261019T162842Z/picks.csv": [
+  [
+   "e19e74f8d4864698eeec9c6eba9497ec427a5b65",
+   "2026-10-19T16:28:45Z"
+  ]
+ ],
+ "live_archive/2026/week_07/snapshots/20261019T191519Z/picks.csv": [
+  [
+   "df2f5b6aa34e01dbba74d028ec25406bef72b8a4",
+   "2026-10-19T19:15:22Z"
+  ]
+ ],
+ "live_archive/2026/week_07/snapshots/20261025T134340Z/picks.csv": [
+  [
+   "df8409d7ad876a84f949f15cab26e2875c190e95",
+   "2026-10-25T13:43:44Z"
+  ]
+ ],
+ "live_archive/2026/week_07/snapshots/20261022T143130Z/picks.csv": [
+  [
+   "dc2dbf0444e29159bc8fb753afd9530b69916fb9",
+   "2026-10-22T14:31:32Z"
+  ]
+ ],
+ "live_archive/2026/week_06/snapshots/20261018T185238Z/picks.csv": [
+  [
+   "db650ac24ddebc85f3c569e1d950c29b3c6e3316",
+   "2026-10-18T18:52:41Z"
+  ]
+ ],
+ "live_archive/2026/week_08/snapshots/20261026T191102Z/picks.csv": [
+  [
+   "34dccf0948bbd3b29b80f2883ce040faa86b28e7",
+   "2026-10-26T19:11:05Z"
+  ]
+ ],
+ "live_archive/2026/week_07/snapshots/20261026T160830Z/picks.csv": [
+  [
+   "de976070c8890a22b836e756b158e9867558f8b0",
+   "2026-10-26T16:08:33Z"
+  ]
+ ],
+ "live_archive/2026/week_08/snapshots/20261029T160756Z/picks.csv": [
+  [
+   "0a2d3d1238e9c0e1fca144b4efbad96ebbd87f54",
+   "2026-10-29T16:07:59Z"
+  ]
+ ],
+ "live_archive/2026/week_08/snapshots/20261102T193000Z/picks.csv": [
+  [
+   "b8a0bacfc2b25abf669a8aa4f28dfcef9daa5d31",
+   "2026-11-02T19:30:04Z"
+  ]
+ ],
+ "live_archive/2026/week_09/snapshots/20261102T221650Z/picks.csv": [
+  [
+   "fb109d8d52dbcfa9dd640aa2541edb5babfaf149",
+   "2026-11-02T22:16:54Z"
+  ]
+ ],
+ "live_archive/2026/week_08/snapshots/20261101T160224Z/picks.csv": [
+  [
+   "8efe706369460f8c13539dcb95ddf08f9f414e34",
+   "2026-11-01T16:02:27Z"
+  ]
+ ],
+ "live_archive/2026/week_09/snapshots/20261105T085235Z/picks.csv": [
+  [
+   "06fb0f2d7d0de32cc40307b29f2280eb618f4367",
+   "2026-11-05T08:52:43Z"
+  ]
+ ],
+ "live_archive/2026/week_09/snapshots/20261109T195012Z/picks.csv": [
+  [
+   "7dd883d777c5f64aa3c35e83f27c5c564d3131bf",
+   "2026-11-09T19:50:15Z"
+  ]
+ ],
+ "live_archive/2026/week_09/snapshots/20261105T172522Z/picks.csv": [
+  [
+   "ad722206b834cf3b87275105acb39132e800a8fb",
+   "2026-11-05T17:25:25Z"
+  ]
+ ],
+ "live_archive/2026/week_09/snapshots/20261108T155843Z/picks.csv": [
+  [
+   "e09dca273658cdcf58cb22fbb655028d3114b26d",
+   "2026-11-08T15:58:46Z"
+  ]
+ ],
+ "live_archive/2026/week_09/snapshots/20261108T141801Z/picks.csv": [
+  [
+   "b754d10fc12025afd4c471842db648e993b25062",
+   "2026-11-08T14:18:06Z"
+  ]
+ ],
+ "live_archive/2026/week_10/snapshots/20261109T225741Z/picks.csv": [
+  [
+   "03793fb7d0b6980abefd0841441242645d0e999a",
+   "2026-11-09T22:57:44Z"
+  ]
+ ],
+ "live_archive/2026/week_10/snapshots/20261112T173648Z/picks.csv": [
+  [
+   "b7e98d6ab1a88cdd4ce403d6bf7a0e6aa177aca3",
+   "2026-11-12T17:36:52Z"
+  ]
+ ],
+ "live_archive/2026/week_10/snapshots/20261115T162214Z/picks.csv": [
+  [
+   "d664c0a2e49d6f2970877f8ae2fcda5587debe07",
+   "2026-11-15T16:22:18Z"
+  ]
+ ],
+ "live_archive/2026/week_10/snapshots/20261116T193646Z/picks.csv": [
+  [
+   "74b757a1d66449b5a3c0e938a0d4c40fd034c557",
+   "2026-11-16T19:36:48Z"
+  ]
+ ],
+ "live_archive/2026/week_11/snapshots/20261116T225054Z/picks.csv": [
+  [
+   "efc7acaba10baf715d3fe707cbcd427a72302001",
+   "2026-11-16T22:50:58Z"
+  ]
+ ],
+ "live_archive/2026/week_11/snapshots/20261123T212553Z/picks.csv": [
+  [
+   "ffd699a6621edcd2a18ee90b5b6c628ffae4bd20",
+   "2026-11-23T21:25:56Z"
+  ]
+ ],
+ "live_archive/2026/week_11/snapshots/20261119T181649Z/picks.csv": [
+  [
+   "128937991280c39bfda942b3d3b20f27db37f373",
+   "2026-11-19T18:16:53Z"
+  ]
+ ],
+ "live_archive/2026/week_12/snapshots/20261124T004435Z/picks.csv": [
+  [
+   "30f98b40dca787486f757c381ed34f156514f391",
+   "2026-11-24T00:44:38Z"
+  ]
+ ],
+ "live_archive/2026/week_11/snapshots/20261122T171007Z/picks.csv": [
+  [
+   "cc973ce2fe56e206a4c0850bf2465145b837975f",
+   "2026-11-22T17:10:09Z"
+  ]
+ ],
+ "live_archive/2026/week_12/snapshots/20261126T190013Z/picks.csv": [
+  [
+   "7cd1422799fd6e26ffdcc3410dd375cfa364cfdb",
+   "2026-11-26T19:00:16Z"
+  ]
+ ],
+ "live_archive/2026/week_12/snapshots/20261126T004801Z/picks.csv": [
+  [
+   "583506f3a66ec4a65dfc34d5728c3925f7f011eb",
+   "2026-11-26T00:48:07Z"
+  ]
+ ],
+ "live_archive/2026/week_12/snapshots/20261130T223612Z/picks.csv": [
+  [
+   "ef049db84fbc188eaedc99e961e09b8ca28821f8",
+   "2026-11-30T22:36:15Z"
+  ]
+ ],
+ "live_archive/2026/week_12/snapshots/20261129T175203Z/picks.csv": [
+  [
+   "f458e609346b192ec87aa324880c7485c593f238",
+   "2026-11-29T17:52:06Z"
+  ]
+ ],
+ "live_archive/2026/week_13/snapshots/20261201T034618Z/picks.csv": [
+  [
+   "7911db6458004ddc5dbe75cc8152a4f08953e6c7",
+   "2026-12-01T03:46:22Z"
+  ]
+ ],
+ "live_archive/2026/week_13/snapshots/20261206T175246Z/picks.csv": [
+  [
+   "9be79cce20182b0e0ca7a50fd7f879084d4a7abe",
+   "2026-12-06T17:52:49Z"
+  ]
+ ],
+ "live_archive/2026/week_13/snapshots/20261203T233744Z/picks.csv": [
+  [
+   "40b3ac887a8bf63c0bbfaf4a42a60c67da13ff7b",
+   "2026-12-03T23:37:47Z"
+  ]
+ ],
+ "live_archive/2026/week_13/snapshots/20261207T225248Z/picks.csv": [
+  [
+   "bb25427d96601766f99fa77d88ce914651cbc1ff",
+   "2026-12-07T22:52:51Z"
+  ]
+ ],
+ "live_archive/2026/week_14/snapshots/20261208T025510Z/picks.csv": [
+  [
+   "8831f02a441e24e3f57ee600d2626c8f7a2cc485",
+   "2026-12-08T02:55:13Z"
+  ]
+ ],
+ "live_archive/2026/week_13/snapshots/20261206T174822Z/picks.csv": [
+  [
+   "2ea1e123e3a9c3334868b3c56a5b602224a2971b",
+   "2026-12-06T17:48:27Z"
+  ]
+ ],
+ "live_archive/2026/week_14/snapshots/20261213T201627Z/picks.csv": [
+  [
+   "fd62ade2a9eae278ed8687ae6995720d7d029fde",
+   "2026-12-13T20:16:30Z"
+  ]
+ ],
+ "live_archive/2026/week_14/snapshots/20261214T005451Z/picks.csv": [
+  [
+   "27845ed11f9ac80e0ecc10552e90b5bd79babd96",
+   "2026-12-14T00:54:53Z"
+  ]
+ ],
+ "live_archive/2026/week_15/snapshots/20261215T065933Z/picks.csv": [
+  [
+   "5273e35765677e6411d1fa2c36c728602a570082",
+   "2026-12-15T06:59:37Z"
+  ]
+ ],
+ "live_archive/2026/week_15/snapshots/20261215T104437Z/picks.csv": [
+  [
+   "c44f6e9915ea358cb7422e0168f250a6a5e86cf0",
+   "2026-12-15T10:44:42Z"
+  ]
+ ],
+ "live_archive/2026/week_14/snapshots/20261215T010301Z/picks.csv": [
+  [
+   "b65aca2debf6b264f96bd85da0fd7c9d68cbedc2",
+   "2026-12-15T01:03:07Z"
+  ]
+ ],
+ "live_archive/2026/week_15/snapshots/20261217T154916Z/picks.csv": [
+  [
+   "5e4a59510b0565775bdc027b52cae70fc791df96",
+   "2026-12-17T15:49:18Z"
+  ]
+ ],
+ "live_archive/2026/week_15/snapshots/20261219T214801Z/picks.csv": [
+  [
+   "cd76f6167d0387f9de7a2dcf4fe8a6540387eba0",
+   "2026-12-19T21:48:05Z"
+  ]
+ ],
+ "live_archive/2026/week_15/snapshots/20261221T185755Z/picks.csv": [
+  [
+   "c8a35f0f4018e34788bae056be572e727aae6f65",
+   "2026-12-21T18:57:58Z"
+  ]
+ ],
+ "live_archive/2026/week_15/snapshots/20261220T010801Z/picks.csv": [
+  [
+   "534533e6fb0db120c3ca76263d95902182d98fc8",
+   "2026-12-20T01:08:07Z"
+  ]
+ ],
+ "live_archive/2026/week_15/snapshots/20261220T151531Z/picks.csv": [
+  [
+   "635b450acb8682308b640e4e3dc8740c7e731991",
+   "2026-12-20T15:15:34Z"
+  ]
+ ],
+ "live_archive/2026/week_16/snapshots/20261221T213808Z/picks.csv": [
+  [
+   "d4bdcb07440eb3a52048b9d7ed83d2f2d9d70302",
+   "2026-12-21T21:38:11Z"
+  ]
+ ]
+}

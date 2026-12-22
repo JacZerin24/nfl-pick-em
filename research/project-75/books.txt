@@ -1,0 +1,19 @@
+files,book rows,consensus rows 302 58490 9720
+book rows missing probability, negative age, missing age, age >300s 10116 31 0 248
+consensus with nonpositive lead, positive lead 72 9648
+positive lead paired quotes 47932
+               size  median    max
+bookmaker_key                     
+betmgm         3804    43.1  191.3
+betonlineag    3499    34.7  119.0
+betrivers      6261    37.4  641.2
+betus          3329    41.7  402.2
+bovada         3499    82.4  786.9
+draftkings     9648    39.4  170.9
+fanduel        6562    16.5  379.3
+lowvig         3499    37.2  190.5
+mybookieag     4242    68.7  176.0
+pinnacle       3589    14.0  733.2
+duplicate same prices and update beyond first 397
+lowvig/betonlineag same prices and time, both present 271 3499
+all medians and individual two-way probabilities reproduced
