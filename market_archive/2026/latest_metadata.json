@@ -4,11 +4,11 @@
   "events_returned": 32,
   "markets": "h2h,spreads,totals",
   "quota_last": "3",
-  "quota_remaining": "325",
-  "quota_used": "175",
+  "quota_remaining": "321",
+  "quota_used": "179",
   "research_only": true,
   "snapshot_role": "SCHEDULED_FULL",
-  "snapshot_utc": "2026-12-22T22:59:17Z",
+  "snapshot_utc": "2026-12-23T08:43:26Z",
   "source": "the-odds-api-v4",
   "sport_key": "americanfootball_nfl"
 }
