@@ -1,0 +1,14 @@
+{
+  "bookmaker_rows_written": 257,
+  "bookmakers_requested": "pinnacle,draftkings,fanduel,betmgm,betrivers,betonlineag,bovada,betus,lowvig,mybookieag",
+  "events_returned": 31,
+  "markets": "h2h,spreads,totals",
+  "quota_last": "3",
+  "quota_remaining": "293",
+  "quota_used": "207",
+  "research_only": true,
+  "snapshot_role": "SCHEDULED_FULL",
+  "snapshot_utc": "2026-12-25T17:13:25Z",
+  "source": "the-odds-api-v4",
+  "sport_key": "americanfootball_nfl"
+}
