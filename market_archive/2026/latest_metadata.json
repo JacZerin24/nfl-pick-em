@@ -1,14 +1,14 @@
 {
-  "bookmaker_rows_written": 10,
+  "bookmaker_rows_written": 34,
   "bookmakers_requested": "pinnacle,draftkings,fanduel,betmgm,betrivers,betonlineag,bovada,betus,lowvig,mybookieag",
-  "events_returned": 5,
-  "markets": "h2h",
-  "quota_last": "1",
-  "quota_remaining": "264",
-  "quota_used": "236",
+  "events_returned": 4,
+  "markets": "h2h,spreads,totals",
+  "quota_last": "3",
+  "quota_remaining": "261",
+  "quota_used": "239",
   "research_only": true,
-  "snapshot_role": "NEAR_KICKOFF_H2H",
-  "snapshot_utc": "2026-12-27T21:24:19Z",
+  "snapshot_role": "SCHEDULED_FULL",
+  "snapshot_utc": "2026-12-27T22:09:55Z",
   "source": "the-odds-api-v4",
   "sport_key": "americanfootball_nfl"
 }

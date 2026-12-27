@@ -1,0 +1,1844 @@
+[
+  {
+    "away_team": "Tennessee Titans",
+    "bookmakers": [
+      {
+        "key": "draftkings",
+        "last_update": "2026-12-27T22:08:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:08:20Z",
+            "outcomes": [
+              {
+                "name": "Las Vegas Raiders",
+                "price": -392
+              },
+              {
+                "name": "Tennessee Titans",
+                "price": 274
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:08:20Z",
+            "outcomes": [
+              {
+                "name": "Las Vegas Raiders",
+                "point": -6.5,
+                "price": -120
+              },
+              {
+                "name": "Tennessee Titans",
+                "point": 6.5,
+                "price": -110
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:08:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 41.5,
+                "price": -120
+              },
+              {
+                "name": "Under",
+                "point": 41.5,
+                "price": -110
+              }
+            ]
+          }
+        ],
+        "title": "DraftKings"
+      },
+      {
+        "key": "fanduel",
+        "last_update": "2026-12-27T22:09:44Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:09:44Z",
+            "outcomes": [
+              {
+                "name": "Las Vegas Raiders",
+                "price": -400
+              },
+              {
+                "name": "Tennessee Titans",
+                "price": 285
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:09:44Z",
+            "outcomes": [
+              {
+                "name": "Las Vegas Raiders",
+                "point": -6.5,
+                "price": -114
+              },
+              {
+                "name": "Tennessee Titans",
+                "point": 6.5,
+                "price": -114
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:09:44Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 41.5,
+                "price": -114
+              },
+              {
+                "name": "Under",
+                "point": 41.5,
+                "price": -114
+              }
+            ]
+          }
+        ],
+        "title": "FanDuel"
+      },
+      {
+        "key": "betrivers",
+        "last_update": "2026-12-27T22:09:37Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:09:37Z",
+            "outcomes": [
+              {
+                "name": "Las Vegas Raiders",
+                "price": -420
+              },
+              {
+                "name": "Tennessee Titans",
+                "price": 290
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:09:37Z",
+            "outcomes": [
+              {
+                "name": "Las Vegas Raiders",
+                "point": -6.5,
+                "price": -114
+              },
+              {
+                "name": "Tennessee Titans",
+                "point": 6.5,
+                "price": -115
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:09:37Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 41.5,
+                "price": -118
+              },
+              {
+                "name": "Under",
+                "point": 41.5,
+                "price": -112
+              }
+            ]
+          }
+        ],
+        "title": "BetRivers"
+      },
+      {
+        "key": "mybookieag",
+        "last_update": "2026-12-27T22:08:32Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:08:32Z",
+            "outcomes": [
+              {
+                "name": "Las Vegas Raiders",
+                "price": -455
+              },
+              {
+                "name": "Tennessee Titans",
+                "price": 320
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:08:32Z",
+            "outcomes": [
+              {
+                "name": "Las Vegas Raiders",
+                "point": -7.5,
+                "price": -105
+              },
+              {
+                "name": "Tennessee Titans",
+                "point": 7.5,
+                "price": -118
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:08:32Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 43.5,
+                "price": -111
+              },
+              {
+                "name": "Under",
+                "point": 43.5,
+                "price": -118
+              }
+            ]
+          }
+        ],
+        "title": "MyBookie.ag"
+      },
+      {
+        "key": "betmgm",
+        "last_update": "2026-12-27T22:09:18Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:09:18Z",
+            "outcomes": [
+              {
+                "name": "Las Vegas Raiders",
+                "price": -400
+              },
+              {
+                "name": "Tennessee Titans",
+                "price": 290
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:09:18Z",
+            "outcomes": [
+              {
+                "name": "Las Vegas Raiders",
+                "point": -6.5,
+                "price": -120
+              },
+              {
+                "name": "Tennessee Titans",
+                "point": 6.5,
+                "price": -108
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:09:18Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 42.5,
+                "price": -115
+              },
+              {
+                "name": "Under",
+                "point": 42.5,
+                "price": -112
+              }
+            ]
+          }
+        ],
+        "title": "BetMGM"
+      },
+      {
+        "key": "pinnacle",
+        "last_update": "2026-12-27T22:09:50Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:09:50Z",
+            "outcomes": [
+              {
+                "name": "Las Vegas Raiders",
+                "price": -479
+              },
+              {
+                "name": "Tennessee Titans",
+                "price": 378
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:09:50Z",
+            "outcomes": [
+              {
+                "name": "Las Vegas Raiders",
+                "point": -8.0,
+                "price": -110
+              },
+              {
+                "name": "Tennessee Titans",
+                "point": 8.0,
+                "price": -106
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:09:50Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 44.0,
+                "price": -109
+              },
+              {
+                "name": "Under",
+                "point": 44.0,
+                "price": -107
+              }
+            ]
+          }
+        ],
+        "title": "Pinnacle"
+      },
+      {
+        "key": "bovada",
+        "last_update": "2026-12-27T22:09:35Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:09:35Z",
+            "outcomes": [
+              {
+                "name": "Las Vegas Raiders",
+                "price": -375
+              },
+              {
+                "name": "Tennessee Titans",
+                "price": 260
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:09:35Z",
+            "outcomes": [
+              {
+                "name": "Las Vegas Raiders",
+                "point": -6.5,
+                "price": -110
+              },
+              {
+                "name": "Tennessee Titans",
+                "point": 6.5,
+                "price": -120
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:09:35Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 41.0,
+                "price": -115
+              },
+              {
+                "name": "Under",
+                "point": 41.0,
+                "price": -115
+              }
+            ]
+          }
+        ],
+        "title": "Bovada"
+      }
+    ],
+    "commence_time": "2026-12-27T21:05:39Z",
+    "home_team": "Las Vegas Raiders",
+    "id": "29425f5c68826d615277cf9be2b82e00",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  },
+  {
+    "away_team": "San Francisco 49ers",
+    "bookmakers": [
+      {
+        "key": "draftkings",
+        "last_update": "2026-12-27T22:08:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:08:20Z",
+            "outcomes": [
+              {
+                "name": "Kansas City Chiefs",
+                "price": -104
+              },
+              {
+                "name": "San Francisco 49ers",
+                "price": -127
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:08:20Z",
+            "outcomes": [
+              {
+                "name": "Kansas City Chiefs",
+                "point": 1.5,
+                "price": -113
+              },
+              {
+                "name": "San Francisco 49ers",
+                "point": -1.5,
+                "price": -117
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:08:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 40.5,
+                "price": -109
+              },
+              {
+                "name": "Under",
+                "point": 40.5,
+                "price": -121
+              }
+            ]
+          }
+        ],
+        "title": "DraftKings"
+      },
+      {
+        "key": "fanduel",
+        "last_update": "2026-12-27T22:09:44Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:09:44Z",
+            "outcomes": [
+              {
+                "name": "Kansas City Chiefs",
+                "price": 100
+              },
+              {
+                "name": "San Francisco 49ers",
+                "price": -128
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:09:44Z",
+            "outcomes": [
+              {
+                "name": "Kansas City Chiefs",
+                "point": 1.5,
+                "price": -118
+              },
+              {
+                "name": "San Francisco 49ers",
+                "point": -1.5,
+                "price": -112
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:09:44Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 40.5,
+                "price": -104
+              },
+              {
+                "name": "Under",
+                "point": 40.5,
+                "price": -125
+              }
+            ]
+          }
+        ],
+        "title": "FanDuel"
+      },
+      {
+        "key": "betrivers",
+        "last_update": "2026-12-27T22:09:37Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:09:37Z",
+            "outcomes": [
+              {
+                "name": "Kansas City Chiefs",
+                "price": 104
+              },
+              {
+                "name": "San Francisco 49ers",
+                "price": -130
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:09:37Z",
+            "outcomes": [
+              {
+                "name": "Kansas City Chiefs",
+                "point": 1.5,
+                "price": -118
+              },
+              {
+                "name": "San Francisco 49ers",
+                "point": -1.5,
+                "price": -114
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:09:37Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 39.5,
+                "price": -117
+              },
+              {
+                "name": "Under",
+                "point": 39.5,
+                "price": -110
+              }
+            ]
+          }
+        ],
+        "title": "BetRivers"
+      },
+      {
+        "key": "mybookieag",
+        "last_update": "2026-12-27T22:08:32Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:08:32Z",
+            "outcomes": [
+              {
+                "name": "Kansas City Chiefs",
+                "price": -125
+              },
+              {
+                "name": "San Francisco 49ers",
+                "price": 100
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:08:32Z",
+            "outcomes": [
+              {
+                "name": "Kansas City Chiefs",
+                "point": -1.5,
+                "price": -111
+              },
+              {
+                "name": "San Francisco 49ers",
+                "point": 1.5,
+                "price": -118
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:08:32Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 40.5,
+                "price": -105
+              },
+              {
+                "name": "Under",
+                "point": 40.5,
+                "price": -118
+              }
+            ]
+          }
+        ],
+        "title": "MyBookie.ag"
+      },
+      {
+        "key": "betmgm",
+        "last_update": "2026-12-27T22:09:18Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:09:18Z",
+            "outcomes": [
+              {
+                "name": "Kansas City Chiefs",
+                "price": 100
+              },
+              {
+                "name": "San Francisco 49ers",
+                "price": -125
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:09:18Z",
+            "outcomes": [
+              {
+                "name": "Kansas City Chiefs",
+                "point": 1.5,
+                "price": -118
+              },
+              {
+                "name": "San Francisco 49ers",
+                "point": -1.5,
+                "price": -110
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:09:18Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 39.5,
+                "price": -120
+              },
+              {
+                "name": "Under",
+                "point": 39.5,
+                "price": -108
+              }
+            ]
+          }
+        ],
+        "title": "BetMGM"
+      },
+      {
+        "key": "bovada",
+        "last_update": "2026-12-27T22:09:35Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:09:35Z",
+            "outcomes": [
+              {
+                "name": "Kansas City Chiefs",
+                "price": -105
+              },
+              {
+                "name": "San Francisco 49ers",
+                "price": -125
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:09:35Z",
+            "outcomes": [
+              {
+                "name": "Kansas City Chiefs",
+                "point": 1.0,
+                "price": -115
+              },
+              {
+                "name": "San Francisco 49ers",
+                "point": -1.0,
+                "price": -115
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:09:35Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 40.0,
+                "price": -115
+              },
+              {
+                "name": "Under",
+                "point": 40.0,
+                "price": -115
+              }
+            ]
+          }
+        ],
+        "title": "Bovada"
+      },
+      {
+        "key": "pinnacle",
+        "last_update": "2026-12-27T22:09:50Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:09:50Z",
+            "outcomes": [
+              {
+                "name": "Kansas City Chiefs",
+                "price": 112
+              },
+              {
+                "name": "San Francisco 49ers",
+                "price": -130
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:09:50Z",
+            "outcomes": [
+              {
+                "name": "Kansas City Chiefs",
+                "point": 2.5,
+                "price": -115
+              },
+              {
+                "name": "San Francisco 49ers",
+                "point": -2.5,
+                "price": -101
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:09:50Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 39.5,
+                "price": -108
+              },
+              {
+                "name": "Under",
+                "point": 39.5,
+                "price": -108
+              }
+            ]
+          }
+        ],
+        "title": "Pinnacle"
+      }
+    ],
+    "commence_time": "2026-12-27T21:25:27Z",
+    "home_team": "Kansas City Chiefs",
+    "id": "fc7cce3ae7c73cc7151357829e11b6d5",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  },
+  {
+    "away_team": "Jacksonville Jaguars",
+    "bookmakers": [
+      {
+        "key": "draftkings",
+        "last_update": "2026-12-27T22:08:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:08:20Z",
+            "outcomes": [
+              {
+                "name": "Dallas Cowboys",
+                "price": 148
+              },
+              {
+                "name": "Jacksonville Jaguars",
+                "price": -176
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:08:20Z",
+            "outcomes": [
+              {
+                "name": "Dallas Cowboys",
+                "point": 3.0,
+                "price": -105
+              },
+              {
+                "name": "Jacksonville Jaguars",
+                "point": -3.0,
+                "price": -115
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:08:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 56.5,
+                "price": -114
+              },
+              {
+                "name": "Under",
+                "point": 56.5,
+                "price": -105
+              }
+            ]
+          }
+        ],
+        "title": "DraftKings"
+      },
+      {
+        "key": "fanduel",
+        "last_update": "2026-12-27T22:09:44Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:09:44Z",
+            "outcomes": [
+              {
+                "name": "Dallas Cowboys",
+                "price": 152
+              },
+              {
+                "name": "Jacksonville Jaguars",
+                "price": -180
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:09:44Z",
+            "outcomes": [
+              {
+                "name": "Dallas Cowboys",
+                "point": 3.5,
+                "price": -120
+              },
+              {
+                "name": "Jacksonville Jaguars",
+                "point": -3.5,
+                "price": 100
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:09:44Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 56.5,
+                "price": -112
+              },
+              {
+                "name": "Under",
+                "point": 56.5,
+                "price": -108
+              }
+            ]
+          }
+        ],
+        "title": "FanDuel"
+      },
+      {
+        "key": "betus",
+        "last_update": "2026-12-27T22:09:19Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:09:19Z",
+            "outcomes": [
+              {
+                "name": "Dallas Cowboys",
+                "price": 155
+              },
+              {
+                "name": "Jacksonville Jaguars",
+                "price": -180
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:09:19Z",
+            "outcomes": [
+              {
+                "name": "Dallas Cowboys",
+                "point": 3.0,
+                "price": -105
+              },
+              {
+                "name": "Jacksonville Jaguars",
+                "point": -3.0,
+                "price": -115
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:09:19Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 56.5,
+                "price": -110
+              },
+              {
+                "name": "Under",
+                "point": 56.5,
+                "price": -110
+              }
+            ]
+          }
+        ],
+        "title": "BetUS"
+      },
+      {
+        "key": "betonlineag",
+        "last_update": "2026-12-27T22:09:31Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:09:31Z",
+            "outcomes": [
+              {
+                "name": "Dallas Cowboys",
+                "price": 156
+              },
+              {
+                "name": "Jacksonville Jaguars",
+                "price": -178
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:09:31Z",
+            "outcomes": [
+              {
+                "name": "Dallas Cowboys",
+                "point": 3.0,
+                "price": -102
+              },
+              {
+                "name": "Jacksonville Jaguars",
+                "point": -3.0,
+                "price": -118
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:09:31Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 56.5,
+                "price": -110
+              },
+              {
+                "name": "Under",
+                "point": 56.5,
+                "price": -110
+              }
+            ]
+          }
+        ],
+        "title": "BetOnline.ag"
+      },
+      {
+        "key": "lowvig",
+        "last_update": "2026-12-27T22:08:55Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:08:55Z",
+            "outcomes": [
+              {
+                "name": "Dallas Cowboys",
+                "price": 156
+              },
+              {
+                "name": "Jacksonville Jaguars",
+                "price": -178
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:08:55Z",
+            "outcomes": [
+              {
+                "name": "Dallas Cowboys",
+                "point": 3.0,
+                "price": -101
+              },
+              {
+                "name": "Jacksonville Jaguars",
+                "point": -3.0,
+                "price": -109
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:08:55Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 56.5,
+                "price": -107
+              },
+              {
+                "name": "Under",
+                "point": 56.5,
+                "price": -107
+              }
+            ]
+          }
+        ],
+        "title": "LowVig.ag"
+      },
+      {
+        "key": "betrivers",
+        "last_update": "2026-12-27T22:09:37Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:09:37Z",
+            "outcomes": [
+              {
+                "name": "Dallas Cowboys",
+                "price": 155
+              },
+              {
+                "name": "Jacksonville Jaguars",
+                "price": -190
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:09:37Z",
+            "outcomes": [
+              {
+                "name": "Dallas Cowboys",
+                "point": 3.5,
+                "price": -117
+              },
+              {
+                "name": "Jacksonville Jaguars",
+                "point": -3.5,
+                "price": -105
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:09:37Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 56.5,
+                "price": -112
+              },
+              {
+                "name": "Under",
+                "point": 56.5,
+                "price": -109
+              }
+            ]
+          }
+        ],
+        "title": "BetRivers"
+      },
+      {
+        "key": "mybookieag",
+        "last_update": "2026-12-27T22:08:32Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:08:32Z",
+            "outcomes": [
+              {
+                "name": "Dallas Cowboys",
+                "price": 158
+              },
+              {
+                "name": "Jacksonville Jaguars",
+                "price": -187
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:08:32Z",
+            "outcomes": [
+              {
+                "name": "Dallas Cowboys",
+                "point": 3.0,
+                "price": -105
+              },
+              {
+                "name": "Jacksonville Jaguars",
+                "point": -3.0,
+                "price": -115
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:08:32Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 56.5,
+                "price": -110
+              },
+              {
+                "name": "Under",
+                "point": 56.5,
+                "price": -110
+              }
+            ]
+          }
+        ],
+        "title": "MyBookie.ag"
+      },
+      {
+        "key": "betmgm",
+        "last_update": "2026-12-27T22:09:18Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:09:18Z",
+            "outcomes": [
+              {
+                "name": "Dallas Cowboys",
+                "price": 150
+              },
+              {
+                "name": "Jacksonville Jaguars",
+                "price": -185
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:09:18Z",
+            "outcomes": [
+              {
+                "name": "Dallas Cowboys",
+                "point": 3.5,
+                "price": -120
+              },
+              {
+                "name": "Jacksonville Jaguars",
+                "point": -3.5,
+                "price": 100
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:09:18Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 56.5,
+                "price": -110
+              },
+              {
+                "name": "Under",
+                "point": 56.5,
+                "price": -108
+              }
+            ]
+          }
+        ],
+        "title": "BetMGM"
+      },
+      {
+        "key": "pinnacle",
+        "last_update": "2026-12-27T22:09:50Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:09:50Z",
+            "outcomes": [
+              {
+                "name": "Dallas Cowboys",
+                "price": 156
+              },
+              {
+                "name": "Jacksonville Jaguars",
+                "price": -174
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:09:50Z",
+            "outcomes": [
+              {
+                "name": "Dallas Cowboys",
+                "point": 3.5,
+                "price": -125
+              },
+              {
+                "name": "Jacksonville Jaguars",
+                "point": -3.5,
+                "price": 113
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:09:50Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 56.5,
+                "price": -108
+              },
+              {
+                "name": "Under",
+                "point": 56.5,
+                "price": -104
+              }
+            ]
+          }
+        ],
+        "title": "Pinnacle"
+      },
+      {
+        "key": "bovada",
+        "last_update": "2026-12-27T22:09:35Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:09:35Z",
+            "outcomes": [
+              {
+                "name": "Dallas Cowboys",
+                "price": 153
+              },
+              {
+                "name": "Jacksonville Jaguars",
+                "price": -178
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:09:35Z",
+            "outcomes": [
+              {
+                "name": "Dallas Cowboys",
+                "point": 3.0,
+                "price": -105
+              },
+              {
+                "name": "Jacksonville Jaguars",
+                "point": -3.0,
+                "price": -115
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:09:35Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 56.5,
+                "price": -112
+              },
+              {
+                "name": "Under",
+                "point": 56.5,
+                "price": -108
+              }
+            ]
+          }
+        ],
+        "title": "Bovada"
+      }
+    ],
+    "commence_time": "2026-12-28T01:20:00Z",
+    "home_team": "Dallas Cowboys",
+    "id": "b1c4ec04c3398a9efa25492000858384",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  },
+  {
+    "away_team": "New York Giants",
+    "bookmakers": [
+      {
+        "key": "draftkings",
+        "last_update": "2026-12-27T22:08:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:08:20Z",
+            "outcomes": [
+              {
+                "name": "Detroit Lions",
+                "price": -289
+              },
+              {
+                "name": "New York Giants",
+                "price": 236
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:08:20Z",
+            "outcomes": [
+              {
+                "name": "Detroit Lions",
+                "point": -6.0,
+                "price": -111
+              },
+              {
+                "name": "New York Giants",
+                "point": 6.0,
+                "price": -108
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:08:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 50.5,
+                "price": -106
+              },
+              {
+                "name": "Under",
+                "point": 50.5,
+                "price": -113
+              }
+            ]
+          }
+        ],
+        "title": "DraftKings"
+      },
+      {
+        "key": "fanduel",
+        "last_update": "2026-12-27T22:09:44Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:09:44Z",
+            "outcomes": [
+              {
+                "name": "Detroit Lions",
+                "price": -295
+              },
+              {
+                "name": "New York Giants",
+                "price": 240
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:09:44Z",
+            "outcomes": [
+              {
+                "name": "Detroit Lions",
+                "point": -5.5,
+                "price": -120
+              },
+              {
+                "name": "New York Giants",
+                "point": 5.5,
+                "price": 100
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:09:44Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 50.5,
+                "price": -105
+              },
+              {
+                "name": "Under",
+                "point": 50.5,
+                "price": -115
+              }
+            ]
+          }
+        ],
+        "title": "FanDuel"
+      },
+      {
+        "key": "betus",
+        "last_update": "2026-12-27T22:09:19Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:09:19Z",
+            "outcomes": [
+              {
+                "name": "Detroit Lions",
+                "price": -265
+              },
+              {
+                "name": "New York Giants",
+                "price": 223
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:09:19Z",
+            "outcomes": [
+              {
+                "name": "Detroit Lions",
+                "point": -6.0,
+                "price": -110
+              },
+              {
+                "name": "New York Giants",
+                "point": 6.0,
+                "price": -110
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:09:19Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 50.0,
+                "price": -110
+              },
+              {
+                "name": "Under",
+                "point": 50.0,
+                "price": -110
+              }
+            ]
+          }
+        ],
+        "title": "BetUS"
+      },
+      {
+        "key": "betonlineag",
+        "last_update": "2026-12-27T22:09:31Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:09:31Z",
+            "outcomes": [
+              {
+                "name": "Detroit Lions",
+                "price": -280
+              },
+              {
+                "name": "New York Giants",
+                "price": 230
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:09:31Z",
+            "outcomes": [
+              {
+                "name": "Detroit Lions",
+                "point": -6.0,
+                "price": -113
+              },
+              {
+                "name": "New York Giants",
+                "point": 6.0,
+                "price": -107
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:09:31Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 50.0,
+                "price": -110
+              },
+              {
+                "name": "Under",
+                "point": 50.0,
+                "price": -110
+              }
+            ]
+          }
+        ],
+        "title": "BetOnline.ag"
+      },
+      {
+        "key": "lowvig",
+        "last_update": "2026-12-27T22:08:55Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:08:55Z",
+            "outcomes": [
+              {
+                "name": "Detroit Lions",
+                "price": -280
+              },
+              {
+                "name": "New York Giants",
+                "price": 230
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:08:55Z",
+            "outcomes": [
+              {
+                "name": "Detroit Lions",
+                "point": -6.0,
+                "price": -108
+              },
+              {
+                "name": "New York Giants",
+                "point": 6.0,
+                "price": -102
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:08:55Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 50.0,
+                "price": -107
+              },
+              {
+                "name": "Under",
+                "point": 50.0,
+                "price": -107
+              }
+            ]
+          }
+        ],
+        "title": "LowVig.ag"
+      },
+      {
+        "key": "betrivers",
+        "last_update": "2026-12-27T22:09:37Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:09:37Z",
+            "outcomes": [
+              {
+                "name": "Detroit Lions",
+                "price": -286
+              },
+              {
+                "name": "New York Giants",
+                "price": 230
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:09:37Z",
+            "outcomes": [
+              {
+                "name": "Detroit Lions",
+                "point": -6.0,
+                "price": -112
+              },
+              {
+                "name": "New York Giants",
+                "point": 6.0,
+                "price": -109
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:09:37Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 49.5,
+                "price": -113
+              },
+              {
+                "name": "Under",
+                "point": 49.5,
+                "price": -108
+              }
+            ]
+          }
+        ],
+        "title": "BetRivers"
+      },
+      {
+        "key": "betmgm",
+        "last_update": "2026-12-27T22:09:18Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:09:18Z",
+            "outcomes": [
+              {
+                "name": "Detroit Lions",
+                "price": -275
+              },
+              {
+                "name": "New York Giants",
+                "price": 230
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:09:18Z",
+            "outcomes": [
+              {
+                "name": "Detroit Lions",
+                "point": -6.0,
+                "price": -108
+              },
+              {
+                "name": "New York Giants",
+                "point": 6.0,
+                "price": -110
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:09:18Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 50.0,
+                "price": -110
+              },
+              {
+                "name": "Under",
+                "point": 50.0,
+                "price": -108
+              }
+            ]
+          }
+        ],
+        "title": "BetMGM"
+      },
+      {
+        "key": "mybookieag",
+        "last_update": "2026-12-27T22:08:32Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:08:32Z",
+            "outcomes": [
+              {
+                "name": "Detroit Lions",
+                "price": -283
+              },
+              {
+                "name": "New York Giants",
+                "price": 222
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:08:32Z",
+            "outcomes": [
+              {
+                "name": "Detroit Lions",
+                "point": -6.0,
+                "price": -110
+              },
+              {
+                "name": "New York Giants",
+                "point": 6.0,
+                "price": -110
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:08:32Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 50.0,
+                "price": -110
+              },
+              {
+                "name": "Under",
+                "point": 50.0,
+                "price": -110
+              }
+            ]
+          }
+        ],
+        "title": "MyBookie.ag"
+      },
+      {
+        "key": "pinnacle",
+        "last_update": "2026-12-27T22:09:50Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:09:50Z",
+            "outcomes": [
+              {
+                "name": "Detroit Lions",
+                "price": -278
+              },
+              {
+                "name": "New York Giants",
+                "price": 234
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:09:50Z",
+            "outcomes": [
+              {
+                "name": "Detroit Lions",
+                "point": -6.0,
+                "price": -110
+              },
+              {
+                "name": "New York Giants",
+                "point": 6.0,
+                "price": -102
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:09:50Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 50.0,
+                "price": -110
+              },
+              {
+                "name": "Under",
+                "point": 50.0,
+                "price": -104
+              }
+            ]
+          }
+        ],
+        "title": "Pinnacle"
+      },
+      {
+        "key": "bovada",
+        "last_update": "2026-12-27T22:09:35Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-12-27T22:09:35Z",
+            "outcomes": [
+              {
+                "name": "Detroit Lions",
+                "price": -280
+              },
+              {
+                "name": "New York Giants",
+                "price": 230
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-12-27T22:09:35Z",
+            "outcomes": [
+              {
+                "name": "Detroit Lions",
+                "point": -6.5,
+                "price": -105
+              },
+              {
+                "name": "New York Giants",
+                "point": 6.5,
+                "price": -115
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-12-27T22:09:35Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "point": 50.0,
+                "price": -112
+              },
+              {
+                "name": "Under",
+                "point": 50.0,
+                "price": -108
+              }
+            ]
+          }
+        ],
+        "title": "Bovada"
+      }
+    ],
+    "commence_time": "2026-12-29T01:15:00Z",
+    "home_team": "Detroit Lions",
+    "id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL"
+  }
+]
