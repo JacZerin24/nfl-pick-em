@@ -1,9 +1,9 @@
 # 2026 NFL Pick'em Prospective Scoreboard
 
-Official scored games: **238** (+ 2 tie excluded)
+Official scored games: **239** (+ 2 tie excluded)
 
-- Model: **162-76 (68.1%)**
-- Market favorite: **160-78 (67.2%)**
+- Model: **163-76 (68.2%)**
+- Market favorite: **161-78 (67.4%)**
 - Net correct picks vs market: **+2**
 
 ## By decision type
@@ -12,7 +12,7 @@ Official scored games: **238** (+ 2 tie excluded)
 |---|---:|---:|---:|---:|
 | CLOSE_MARKET_ALIGNED | 9 | 4-5 | 44.4% | +0 |
 | CLOSE_RESIDUAL | 2 | 2-0 | 100.0% | +2 |
-| FOLLOW_MARKET | 225 | 155-70 | 68.9% | +0 |
+| FOLLOW_MARKET | 226 | 156-70 | 69.0% | +0 |
 | TRUE_UPSET_CONSENSUS | 2 | 1-1 | 50.0% | +0 |
 
 ## By week
@@ -35,9 +35,10 @@ Official scored games: **238** (+ 2 tie excluded)
 | 14 | 15 | 10-5 | 10-5 | +0 |
 | 15 | 15 | 9-6 | 9-6 | +0 |
 | 16 | 16 | 14-2 | 14-2 | +0 |
+| 17 | 1 | 1-0 | 1-0 | +0 |
 
 ## Audit rule
 
-Official-entry snapshots used: **203/238**.
+Official-entry snapshots used: **204/239**.
 
 For each game, grading prefers the latest timestamped FINAL_ENTRY or FALLBACK_ENTRY snapshot archived before kickoff. If no such role exists for an older game, grading falls back to the latest pre-kick snapshot. The frozen 2026 model rules are not retuned from these results during the prospective season test.
